@@ -1,5 +1,215 @@
 [
   {
+    "title": "방향성의 80%를 좌우하는 얼라이먼트(정렬)와 클럽별 공의 위치 총정리! 자꾸 좌우로 빗나간다면 스윙 전에 이것부터 점검하세요 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224525485745",
+    "date": "2026.12.25",
+    "image": "assets/blog-thumb-224525485745.png"
+  },
+  {
+    "title": "골린이도 골프피팅이 필요할까? 초보자가 흔히 하는 오해 3가지와 꼭 알아야 할 클럽 피팅 기초 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224525468845",
+    "date": "2026.12.24",
+    "image": "assets/blog-thumb-224525468845.png"
+  },
+  {
+    "title": "초경량 고강성 드라이버 샤프트 트렌드! 리오넥스 매그너스(MAGNUS) 3A·3S·3X·4S·4X·5S 스펙 분석과 피팅 체크포인트 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224525420813",
+    "date": "2026.12.23",
+    "image": "assets/blog-thumb-224525420813.jpg"
+  },
+  {
+    "title": "아이언 라이각(Lie Angle) 1도의 마법!(부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224516302346",
+    "date": "2026.12.22",
+    "image": "assets/blog-thumb-224516302346.png"
+  },
+  {
+    "title": "두꺼운 그립(미드사이즈 · 오버사이즈) 장점과 단점 총정리! 교체 전 꼭 알아야 할 구질·스윙웨이트 변화 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224516293074",
+    "date": "2026.12.21",
+    "image": "assets/blog-thumb-224516293074.png"
+  },
+  {
+    "title": "허리 디스크 로 &#39;허리 덜 써도 되는 스윙&#39; (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224516280528",
+    "date": "2026.12.20",
+    "image": "assets/blog-thumb-224516280528.png"
+  },
+  {
+    "title": "라운드 그립 vs 립 그립(백라인), 나에게 필요한 선택은? 스퀘어 그립 정렬과 구질·샷 타입별 피팅 기준 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224516267719",
+    "date": "2026.12.19",
+    "image": "assets/blog-thumb-224516267719.png"
+  },
+  {
+    "title": "그립 사이즈와 무게만 바꿔도 훅·슬라이스가 잡힌다? 그립 두께가 구질과 스윙웨이트를 바꾸는 물리적 원리 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224516247480",
+    "date": "2026.12.18",
+    "image": "assets/blog-thumb-224516247480.jpg"
+  },
+  {
+    "title": "나에게 맞는 골프 그립 사이즈 선택법! 장갑 호수별 기준과 58·60·62 코어 내경의 진실 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224516056208",
+    "date": "2026.12.17",
+    "image": "assets/blog-thumb-224516056208.png"
+  },
+  {
+    "title": "7번 아이언 샤프트 무게 선택 공식! 내 체격과 다운스윙 전환 속도에 맞는 90g · 100g · 110g대 선택 가이드 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224507479534",
+    "date": "2026.12.16",
+    "image": "assets/blog-thumb-224507479534.png"
+  },
+  {
+    "title": "30g~40g대 초경량 샤프트의 반전! 시니어·여성뿐 아니라 빠른 스윙 스피드 골퍼도 &#39;초경량 고강성&#39;을 선택하는 이유 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224507349067",
+    "date": "2026.12.15",
+    "image": "assets/blog-thumb-224507349067.jpg"
+  },
+  {
+    "title": "샤프트 킥포인트(Low·Mid·High) 오해와 진실! 내 릴리즈 타이밍과 맞지 않을 때 생기는 슬라이스·훅 원인 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224507333708",
+    "date": "2026.12.14",
+    "image": "assets/blog-thumb-224507333708.png"
+  },
+  {
+    "title": "드라이버 비거리 20m 늘리는 &#39;고탄도·저스핀(High Launch, Low Spin)&#39;의 비밀! 론치모니터 발사각·스핀양 세팅법 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224507323839",
+    "date": "2026.12.13",
+    "image": "assets/blog-thumb-224507323839.jpg"
+  },
+  {
+    "title": "스탁 샤프트 vs 애프터마켓 샤프트의 결정적 차이! 같은 &#39;50S&#39; 표기인데 실제 CPM·토크·복원력 다른 이유 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224507315552",
+    "date": "2026.12.12",
+    "image": "assets/blog-thumb-224507315552.jpg"
+  },
+  {
+    "title": "그린 주변에서 타수 다 까먹는 어프로치 온탕냉탕 탈출법! 10m·30m·50m 거리별 숏게임 핵심 원리 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224507222995",
+    "date": "2026.12.11",
+    "image": "assets/blog-thumb-224507222995.png"
+  },
+  {
+    "title": "인도어 연습장에서는 잘 맞는데 필드만 나가면 아이언 뒷땅·탑볼이 나는 이유! 정타율을 높이는 2가지 핵심 교정법 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224507192177",
+    "date": "2026.12.10",
+    "image": "assets/blog-thumb-224507192177.jpg"
+  },
+  {
+    "title": "프로젝트 X 타이탄 블랙(Project X TITAN Black) 드라이버 샤프트 완벽 분석! 5S(50 6.0) vs 6S(60 6.0) 공식 제원·EI 커브·Synex 기술 비",
+    "url": "https://blog.naver.com/yhjo0720/224506202170",
+    "date": "2026.12.09",
+    "image": "assets/blog-thumb-224506202170.jpg"
+  },
+  {
+    "title": "라이존(LYZON) 드라이버 샤프트 완벽 분석! #3L(37g)부터 #6S(63g)까지 공식 제원·킥포인트·스피드별 선택 기준 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224506172204",
+    "date": "2026.12.08",
+    "image": "assets/blog-thumb-224506172204.png"
+  },
+  {
+    "title": "산키 발할라(SANKI Valhalla) 드라이버 샤프트 집중 분석! F30(R2~TX)·F40(R1~S)부터 파워코어 4X까지 초경량 고강성 선택 기준 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224506108190",
+    "date": "2026.12.07",
+    "image": "assets/blog-thumb-224506108190.png"
+  },
+  {
+    "title": "이토보리(ITOBORI) V4 웨지 집중 분석! S25C 연철 단조·머시닝 절삭 공법과 와이드 솔 그라인드 설계",
+    "url": "https://blog.naver.com/yhjo0720/224498515152",
+    "date": "2026.12.06",
+    "image": "assets/blog-thumb-224498515152.png"
+  },
+  {
+    "title": "이토보리(ITOBORI) 트럼프 아이언 헤드 집중 분석!  핸드 그라인딩 공법과 3가지 백페이스 구조의 매력",
+    "url": "https://blog.naver.com/yhjo0720/224498501474",
+    "date": "2026.12.05",
+    "image": "assets/blog-thumb-224498501474.png"
+  },
+  {
+    "title": "스틸 vs 스틸파이버 아이언 샤프트 비교! 무게를 20g 낮췄는데 더 단단하게 느껴지는 이유 (부산 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224495987018",
+    "date": "2026.12.04",
+    "image": "assets/blog-thumb-224495987018.jpg"
+  },
+  {
+    "title": "에폰(EPON) AF-507 샤프트 매칭.트래빌·스틸파이버·경량스틸 비교 (부산 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224496757463",
+    "date": "2026.12.03",
+    "image": "assets/blog-thumb-224496757463.jpg"
+  },
+  {
+    "title": "후지쿠라 NEW MCI 아이언 샤프트 분석! MCT·DHX 기술로 고스핀·손맛·균형까지 잡은 이유 (부산 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224495998644",
+    "date": "2026.12.02",
+    "image": "assets/blog-thumb-224495998644.jpg"
+  },
+  {
+    "title": "후지쿠라 트래빌(TRAVIL) vs 스틸파이버(H·FC) 아이언 샤프트 비교! 단순 CPM만 보면 안 되는 이유 (부산 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224495993165",
+    "date": "2026.12.01",
+    "image": "assets/blog-thumb-224495993165.jpg"
+  },
+  {
+    "title": "에폰(EPON) DOA DF-606 아이언 분석! &#39;DEAD OR ALIVE by EPON&#39; 비거리 단조 캐비티 피팅 가이드",
+    "url": "https://blog.naver.com/yhjo0720/224498399750",
+    "date": "2026.11.30",
+    "image": "assets/blog-thumb-224498399750.png"
+  },
+  {
+    "title": "드라이버 샤프트 선택 기준! R·S 플렉스 대신 CPM, 킥포인트, 토크를 봐야 하는 이유 (부산 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224495976442",
+    "date": "2026.11.29",
+    "image": "assets/blog-thumb-224495976442.jpg"
+  },
+  {
+    "title": "골프 그립 종류 총정리! 합성고무·엘라스토머·반실(코드) 차이부터 11대 인기 브랜드 선택 기준까지 (부산 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224486966304",
+    "date": "2026.11.28",
+    "image": "assets/blog-thumb-224486966304.jpg"
+  },
+  {
+    "title": "라파엘 샤프트 피팅 분석! 30g대 초경량인데 260 CPM? 3R·3S·3X 선택 기준 (부산 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224486903325",
+    "date": "2026.11.27",
+    "image": "assets/blog-thumb-224486903325.jpg"
+  },
+  {
+    "title": "골프 그립 무게 차이로 클럽 밸런스가 무너진다? 내 손과 스윙에 맞는 그립 교체 기준 4가지 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224486097382",
+    "date": "2026.11.26",
+    "image": "assets/blog-thumb-224486097382.jpg"
+  },
+  {
+    "title": "숏퍼팅이 자꾸 빗나가는 진짜 이유? 퍼터 그립 뒤틀림 자가 점검법",
+    "url": "https://blog.naver.com/yhjo0720/224486085998",
+    "date": "2026.11.25",
+    "image": "assets/blog-thumb-224486085998.jpg"
+  },
+  {
+    "title": "스탁샤프트 와 피팅샵(애프터마켓)사프트의 결정적 차이",
+    "url": "https://blog.naver.com/yhjo0720/224486070812",
+    "date": "2026.11.24",
+    "image": "assets/blog-thumb-224486070812.jpg"
+  },
+  {
+    "title": "벤투스 블랙 TR vs 블루 TR vs 블루 플러스, 내 스윙 스피드에 맞는 선택 기준 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224486063334",
+    "date": "2026.11.23",
+    "image": "assets/blog-thumb-224486063334.jpg"
+  },
+  {
+    "title": "페어웨이 우드 vs 유틸리티 vs 롱아이언, 200m 남은 지형별 클럽 선택 공식 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224486054092",
+    "date": "2026.11.22",
+    "image": "assets/blog-thumb-224486054092.jpg"
+  },
+  {
+    "title": "드라이버 방향성 흔들릴 때? 내 스윙에 맞는 골프 샤프트 선택 기준 5가지 (부산 동래 골프피팅)",
+    "url": "https://blog.naver.com/yhjo0720/224486025258",
+    "date": "2026.11.21",
+    "image": "assets/blog-thumb-224486025258.jpg"
+  },
+  {
     "title": "국산 프리미엄 샤프트 ‘라파엘(LAPA-L)’, KPGA 대표 장타자 허인회와 용품 계약 체결",
     "url": "https://blog.naver.com/yhjo0720/224454350399",
     "date": "2026.10.26",
